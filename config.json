@@ -1,0 +1,22 @@
+{
+  "revenue": {
+    "target": 20000,
+    "warning": 0.8
+  },
+  "orders": {
+    "target": 50,
+    "warning": 0.85
+  },
+  "aov": {
+    "target": 150,
+    "warning": 0.9
+  },
+  "retention": {
+    "target": 0,
+    "warning": 0.85
+  },
+  "city_revenue": {
+    "target": 20000,
+    "warning": 0.8
+  }
+}

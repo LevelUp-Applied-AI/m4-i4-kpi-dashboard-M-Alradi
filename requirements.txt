@@ -7,3 +7,6 @@ statsmodels
 sqlalchemy
 psycopg[binary]
 pytest
+plotly
+dash 
+dash-bootstrap-components
